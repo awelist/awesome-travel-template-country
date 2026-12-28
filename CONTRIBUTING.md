@@ -1,48 +1,77 @@
 # Contributing to Awesome Lists
 
-Thank you for your interest in contributing! 🎉  
+Thank you for your interest in contributing.
 
-We welcome additions that improve and grow our curated collections of high-quality resources.
+Awesome Lists are curated collections of useful, relevant, and high-quality resources. Contributions should strengthen the collection, provide genuine value to its audience, and maintain the editorial standards of the individual list.
+
+Submitting a resource does not guarantee inclusion. Every contribution is subject to review.
+
+## How to Submit a Resource (Issue-First Workflow)
+
+To keep formatting consistent across our lists without requiring contributors to install local build tools, **all new resource submissions go through GitHub Issues**:
+
+1. **Review the list** to understand its scope, categories, formatting, and existing entries.
+2. **Open an "Add a resource" issue** using the structured issue form.
+3. **Complete all required fields**, including the canonical URL, proposed category, concise neutral description, and contributor disclosure.
+4. **Wait for maintainer review.** If accepted, a maintainer will update `src/README.mds` and regenerate `README.md` using [`mdsc`](https://mdsclang.com) (with template metadata managed via [`loom`](https://loomcfg.com)).
+
+> Direct pull requests proposing new resource links may be closed with a note asking you to open an **Add a resource** issue instead.
 
 ## What We're Looking For
 
-- Useful tools, libraries, frameworks, articles, or resources.
-- Well-maintained projects with clear documentation.
-- Content that’s relevant to the theme of the specific Awesome List.
-- Respectful discussion, thoughtful suggestions, and constructive feedback.
+We welcome submissions that provide practical value and are relevant to the subject of the list, including:
 
-## Contribution Guidelines
+- Software, tools, applications, and services.
+- Libraries, frameworks, APIs, and developer resources.
+- Research, technical documentation, and educational materials.
+- Articles, guides, tutorials, and reference materials.
+- Datasets, directories, and other useful resources.
 
-1. **Fork the repository** you want to contribute to.
-2. **Create a new branch** for your changes.
-3. **Make your edits**:
-   - Follow the existing style and format.
-   - Keep descriptions short and informative.
-   - Ensure links are correct and not broken.
-   - Avoid duplicates and low-quality resources.
-4. **Submit a Pull Request** with a clear explanation of what you’re adding or changing.
+Resources should have a clear purpose, a legitimate destination, and enough substance to be useful to the intended audience.
 
-## Pull Request Checklist
+## Scope and Editorial Standards
 
-Before you submit, please ensure:
+Awesome Lists are curated collections, not comprehensive directories or promotional catalogs. Inclusion is selective and considers a resource's relevance, quality, usefulness, and suitability for the list.
 
-- [ ] The link is active and points to a legitimate resource.
-- [ ] The resource is valuable, trustworthy, and relevant.
-- [ ] Descriptions are clear and objective.
-- [ ] The list remains alphabetically sorted (if applicable).
-- [ ] You have not added multiple links to promote a single source.
+- **Relevance and Category Fit:** Directly aligned with the subject and intended audience of the list.
+- **Quality and Usefulness:** Meaningful value, accuracy, completeness, documentation, and usability.
+- **Maintenance and Reliability:** Appropriate activity, release history, documentation updates, and availability.
+- **Maturity and Validation:** Established adoption, credible feedback, or independent evaluations strengthen a submission. No single metric determines acceptance.
+- **Transparency and Trustworthiness:** Accurate descriptions; transparent licensing, pricing, and ownership/affiliation.
+- **Editorial Independence:** Commercial, paid, open-source, and closed-source resources may all be considered on their merits.
 
-## What We Don’t Accept
+## One Resource Per Issue
 
-- Broken links or duplicates.
-- Spam, self-promotion, or low-quality content.
-- Entire frameworks or tools with no documentation.
+Each **Add a resource** issue must contain **one distinct resource and one direct, canonical destination URL**.
 
-## Communication
+Separate products, independent projects, unrelated tools, or standalone services must be submitted as separate issues, even when they belong to the same publisher.
 
-For discussions, suggestions, or feedback:
+## Contributor Disclosure
 
-- Open an issue.
-- Keep your tone respectful and constructive.
+Contributors must disclose their relationship to the resource being submitted:
 
-Let’s make something Awesome together. 🙌
+- Creator, owner, or maintainer.
+- Employee, team member, or representative.
+- Affiliate, partner, or otherwise commercially connected.
+- Not affiliated with the resource.
+- Connected in another way (specify in Additional information).
+
+## Source Files & Generated Outputs
+
+This repository uses deterministic source files under `src/`:
+
+- `src/README.mds` -> compiled to `README.md` with [`mdsc`](https://mdsclang.com)
+- `src/CHANGELOG.mds` -> compiled to `CHANGELOG.md` with [`mdsc`](https://mdsclang.com)
+- `src/awesome-lists.loom` -> compiled to `awesome-lists.json` with [`loom`](https://loomcfg.com)
+
+Maintainers should edit the files in `src/` rather than hand-editing generated Markdown or JSON outputs.
+
+## Review and Editorial Decisions
+
+Editorial decisions may include:
+
+- **Accept:** The resource meets the list's requirements and is added via `src/README.mds`.
+- **Reject for now:** Relevant, but does not yet demonstrate sufficient quality, maturity, validation, or reliability.
+- **Reject:** Does not meet the list's scope, category requirements, or contribution standards.
+
+Thank you for helping build and maintain useful, trustworthy, and genuinely Awesome collections.
